@@ -1,8 +1,8 @@
-#DFA-Minimization
+# DFA-Minimization
 
 A Java command line application for minimizing Deterministic Finite Automata.
 
-#Algorithm
+# Algorithm
 
 Minimization is implemented via **Table Filling Algorithm** based on Myhill-Nerode Theorem.
 
